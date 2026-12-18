@@ -1,6 +1,6 @@
 cask "standlock" do
-  version "0.21.0"
-  sha256 "8ac55bc446da3d9ef0296478043a025c99d90fd182726d8b54aab72c5d9e46e4"
+  version "0.22.0"
+  sha256 "2a28585b172e2ab52a55655723008366494f4d813e90f3dbacc3c77ab1537786"
 
   url "https://github.com/yagizdo/StandLock/releases/download/v#{version}/StandLock-#{version}.dmg"
   name "StandLock"
